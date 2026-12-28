@@ -38,3 +38,8 @@ The original Keynote and extracted slide text are excluded from Git. Only the we
 `scripts/prepare-assets.py` copies the source case videos and endpoint images, generates posters and independent WebP frames, and writes `assets/manifest.json`. It uses FFmpeg, ffprobe, Python, and Pillow. Adjust its `SOURCE` path for another machine. The website itself has no Python or FFmpeg dependency.
 
 `keyframes.mp4` is labeled **Wan2.1**, following the method mapping in the supplied comparison presentation. Dense, sparse, and multi-key names preserve the supplied media variants. Comparisons use normalized time because source clips contain different frame counts and durations. The website makes no numerical performance or publication-status claims.
+
+
+## Project links
+
+Code repository: [YinHan-Zhang/SketchIn-between](https://github.com/YinHan-Zhang/SketchIn-between). The arXiv paper link is reserved on the website and will be added when available.
