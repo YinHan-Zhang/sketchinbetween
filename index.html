@@ -68,6 +68,10 @@
     <section class="method-section" id="method"><div class="section-shell">
       <div class="section-heading"><div><p class="eyebrow">Behind the in-between</p><h2>Learn the motion.<br><em>Transport the detail.</em></h2></div><p class="section-intro">Learning motion correspondence connects the two endpoint sketches and guides the generation of intermediate line art.</p></div>
       <div class="method-steps"><article><span class="method-symbol" aria-hidden="true">⌁</span><h3>Predict the trajectory</h3><p>Estimate endpoint correspondences and learn the paths that connect them through time.</p></article><article><span class="method-symbol" aria-hidden="true">⤨</span><h3>Transport features</h3><p>Carry features from both endpoint sketches along predicted trajectories, with a straight-through estimator.</p></article><article><span class="method-symbol" aria-hidden="true">▧</span><h3>Generate the in-between</h3><p>Use trajectory-guided attention in the diffusion transformer to synthesize the intermediate frames.</p></article></div>
+      <div class="motivation-viewer">
+        <div class="motivation-heading"><div><p class="eyebrow pink">Why in-between?</p><h3>Motivation</h3></div><a class="text-button" href="assets/motivation.pdf" target="_blank" rel="noopener">Open full slide ↗</a></div>
+        <iframe src="assets/motivation.pdf#view=FitH" title="Project motivation slide" loading="lazy"></iframe>
+      </div>
       <button class="diagram-button" id="open-diagram" aria-label="Expand method architecture diagram"><img src="assets/fig_framework.webp" alt="Joint framework: trajectory predictor, bidirectional feature transport, straight-through estimator, and motion selected attention" loading="lazy"><span>Inspect the architecture <b>+</b></span></button>
       <p class="method-caption">Architecture overview from the project materials.</p>
     </div></section>
