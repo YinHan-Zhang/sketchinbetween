@@ -477,6 +477,24 @@ reducedMotion.addEventListener('change', () => {
   if (reducedMotion.matches) automaticVideos.forEach(v => v.pause());
   else inViewVideos.forEach(v => v.play().catch(() => {}));
 });
+$('#copy-bibtex').addEventListener('click', async () => {
+  const button = $('#copy-bibtex');
+  const status = $('#citation-status');
+  try {
+    await navigator.clipboard.writeText($('#bibtex-code').textContent);
+    button.textContent = 'Copied!';
+    status.textContent = 'BibTeX copied to clipboard.';
+    window.setTimeout(() => { button.textContent = 'Copy BibTeX'; }, 2200);
+  } catch {
+    const selection = window.getSelection();
+    const range = document.createRange();
+    range.selectNodeContents($('#bibtex-code'));
+    selection.removeAllRanges();
+    selection.addRange(range);
+    status.textContent = 'Copy the selected citation, or download the .bib file.';
+  }
+});
+
 async function init() {
   try {
     const response = await fetch('assets/manifest.json');
